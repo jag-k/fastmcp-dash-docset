@@ -140,6 +140,11 @@
     "archive": "docsets/FastMCP-4.0.0.tgz"
   },
   {
+    "version": "3.4.12",
+    "tag": "v3.4.12",
+    "archive": "docsets/FastMCP-3.4.12.tgz"
+  },
+  {
     "version": "3.4.11",
     "tag": "v3.4.11",
     "archive": "docsets/FastMCP-3.4.11.tgz"
